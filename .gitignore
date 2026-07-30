@@ -1,0 +1,13 @@
+# 데이터셋·가중치는 넣지 않는다 (용량)
+data/
+**/MNIST/
+**/FashionMNIST/
+**/cifar*/
+*.pth
+*.pt
+*.bin
+*.zip
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
