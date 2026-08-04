@@ -3,7 +3,7 @@
 **《파이토치 기초부터 강화학습까지》 교재의 실습 코드**입니다.
 설치 없이 **구글 코랩에서 바로** 열어 실행할 수 있습니다.
 
-> 이애본 (Ph.D Aebon) · DreamIT Biz
+> 이애본 (Aebon, Ph.D) · DreamIT Biz
 > 교재·학습 사이트: 준비 중
 
 ---
@@ -90,7 +90,7 @@ COCO8 · UCF101 · 커스텀 이미지셋 등이 해당합니다.
 
 ---
 
-*Ph.D Aebon & Claude Code 협작 전자출판 · © 2026 DreamIT Biz*
+*Aebon, Ph.D & Claude Code 협작 전자출판 · © 2026 DreamIT Biz*
 
 코드는 학습 목적으로 자유롭게 쓰셔도 됩니다.
 교재 본문(설명·도해)의 저작권은 저작자에게 있습니다.
