@@ -23,13 +23,13 @@
 노트북 경로 앞에 이 주소를 붙이면 바로 열립니다.
 
 ```
-https://colab.research.google.com/github/aebonlee/pytorch-study-lab/blob/main/<경로>
+https://colab.research.google.com/github/jungaistar/pytorch-study-lab/blob/main/<경로>
 ```
 
 예시 — 제1부 2장 텐서
 
 ```
-https://colab.research.google.com/github/aebonlee/pytorch-study-lab/blob/main/notebooks/part1_기초/2_기본_텐서(Tensor).ipynb
+https://colab.research.google.com/github/jungaistar/pytorch-study-lab/blob/main/notebooks/part1_기초/2_기본_텐서(Tensor).ipynb
 ```
 
 GitHub 에서 `.ipynb` 파일을 연 뒤 **[Open in Colab]** 배지를 눌러도 됩니다.
