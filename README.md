@@ -118,12 +118,12 @@ Faster R-CNN → YOLO → Video → 말뭉치
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 43장 | [Image Task와 데이터셋 이해하기](https://pytorch-study.dreamitbiz.com/#/ch/6-1) | `ch43.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch43.ipynb) |
-| 44장 | [Pytorch Model Zoo(Faster R-CNN)](https://pytorch-study.dreamitbiz.com/#/ch/6-2) | `ch44.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch44.ipynb) |
-| 45장 | [Image 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-3) | `ch45.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch45.ipynb) |
-| 46장 | [Image 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-4) | `ch46.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch46.ipynb) |
-| 47장 | [Image 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-5) | `ch47.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch47.ipynb) |
-| 48장 | [Image 가중치로 추론 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-6) | `ch48.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch48.ipynb) |
+| 43장 | [이미지 과제의 종류와 라벨: 사진 1장에 분류 · 탐지 · 분할의 라벨 그려 보기](https://pytorch-study.dreamitbiz.com/#/ch/6-1) | `ch43.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch43.ipynb) |
+| 44장 | [사전학습된 Faster R-CNN: 구조를 읽고 출력 층을 2종용으로 바꾸기](https://pytorch-study.dreamitbiz.com/#/ch/6-2) | `ch44.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch44.ipynb) |
+| 45장 | [모델이 받는 것 알아내기: 학습 모드의 입력과 사진 목록 파일](https://pytorch-study.dreamitbiz.com/#/ch/6-3) | `ch45.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch45.ipynb) |
+| 46장 | [사진과 상자를 함께 변형하기: PetHeadDataset 과 DataLoader](https://pytorch-study.dreamitbiz.com/#/ch/6-4) | `ch46.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch46.ipynb) |
+| 47장 | [탐지 모델 학습하기: 손실 4가지를 더해 학습하고 IoU 로 평가하기](https://pytorch-study.dreamitbiz.com/#/ch/6-5) | `ch47.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch47.ipynb) |
+| 48장 | [학습한 가중치로 머리 찾기: 겹친 상자 정리하기와 문턱 정하기](https://pytorch-study.dreamitbiz.com/#/ch/6-6) | `ch48.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch48.ipynb) |
 | 49장 | [YOLO 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-7) | `ch49.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch49.ipynb) |
 | 50장 | [YOLO 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-8) | `ch50.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch50.ipynb) |
 | 51장 | [YOLO 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-9) | `ch51.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch51.ipynb) |
