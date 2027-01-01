@@ -26,14 +26,14 @@
 https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch03.ipynb
 ```
 
-파일 이름은 장 번호입니다 — `ch03.ipynb` 는 3장, `a1.ipynb` 는 부록 A-1 입니다.
+파일 이름은 장 번호입니다 — `ch03.ipynb` 는 3장, `a1.ipynb` 는 부록 A-1, `b1.ipynb` 는 부록 B-1 입니다.
 
 > **처음이라면** — 코랩에서 연 노트북은 읽기 전용입니다.
 > [파일] → [드라이브에 사본 저장]을 누르면 내 것이 되어 마음대로 고칠 수 있습니다.
 
 ---
 
-## 노트북 60개
+## 노트북 63개
 
 ### 제1부 파이토치 기초
 
@@ -41,11 +41,11 @@ https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 1장 | [PyTorch란?](https://pytorch-study.dreamitbiz.com/#/ch/1-1) | `ch01.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch01.ipynb) |
+| 1장 | [파이토치 개요 및 설치](https://pytorch-study.dreamitbiz.com/#/ch/1-1) | `ch01.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch01.ipynb) |
 | 2장 | [딥러닝 및 머신러닝 이론](https://pytorch-study.dreamitbiz.com/#/ch/1-2) | `ch02.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch02.ipynb) |
 | 3장 | [텐서(Tensor)](https://pytorch-study.dreamitbiz.com/#/ch/1-3) | `ch03.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch03.ipynb) |
-| 4장 | [자동미분 및 손실함수](https://pytorch-study.dreamitbiz.com/#/ch/1-4) | `ch04.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch04.ipynb) |
-| 5장 | [선형회귀 및 로지스틱 회귀](https://pytorch-study.dreamitbiz.com/#/ch/1-5) | `ch05.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch05.ipynb) |
+| 4장 | [자동미분 및 손실 함수](https://pytorch-study.dreamitbiz.com/#/ch/1-4) | `ch04.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch04.ipynb) |
+| 5장 | [선형회귀 및 로지스틱회귀](https://pytorch-study.dreamitbiz.com/#/ch/1-5) | `ch05.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch05.ipynb) |
 | 6장 | [신경망 구조 및 모듈](https://pytorch-study.dreamitbiz.com/#/ch/1-6) | `ch06.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch06.ipynb) |
 | 7장 | [활성화 함수(Activation Function)](https://pytorch-study.dreamitbiz.com/#/ch/1-7) | `ch07.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch07.ipynb) |
 | 8장 | [순전파 및 역전파](https://pytorch-study.dreamitbiz.com/#/ch/1-8) | `ch08.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch08.ipynb) |
@@ -58,9 +58,9 @@ DNN · CNN · RNN
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
 | 10장 | [심층신경망(DNN)을 이용한 회귀](https://pytorch-study.dreamitbiz.com/#/ch/2-1) | `ch10.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch10.ipynb) |
-| 11장 | [CNN(Convolutional Neural Network) : 합성곱 모델 MNIST](https://pytorch-study.dreamitbiz.com/#/ch/2-2) | `ch11.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch11.ipynb) |
-| 12장 | [CNN 모델 FashionMNIST](https://pytorch-study.dreamitbiz.com/#/ch/2-3) | `ch12.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch12.ipynb) |
-| 13장 | [RNN 모델 기본 원리](https://pytorch-study.dreamitbiz.com/#/ch/2-4) | `ch13.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch13.ipynb) |
+| 11장 | [CNN 모델: MNIST 손글씨 숫자 분류](https://pytorch-study.dreamitbiz.com/#/ch/2-2) | `ch11.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch11.ipynb) |
+| 12장 | [CNN 모델: FashionMNIST 옷 그림 분류](https://pytorch-study.dreamitbiz.com/#/ch/2-3) | `ch12.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch12.ipynb) |
+| 13장 | [순환 신경망(RNN)으로 시퀀스 다루기](https://pytorch-study.dreamitbiz.com/#/ch/2-4) | `ch13.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch13.ipynb) |
 
 ### 제3부 생성·언어 모델
 
@@ -68,10 +68,10 @@ GAN · 트랜스포머 · BERT
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 14장 | [GAN 모델 이미지 생성](https://pytorch-study.dreamitbiz.com/#/ch/3-1) | `ch14.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch14.ipynb) |
-| 15장 | [트랜스포머 모델](https://pytorch-study.dreamitbiz.com/#/ch/3-2) | `ch15.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch15.ipynb) |
-| 16장 | [BERT 모델](https://pytorch-study.dreamitbiz.com/#/ch/3-3) | `ch16.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch16.ipynb) |
-| 17장 | [실전 프로젝트 3 : 영어 리뷰 텍스트를 활용한 감성 분석](https://pytorch-study.dreamitbiz.com/#/ch/3-4) | `ch17.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch17.ipynb) |
+| 14장 | [GAN 모델: 이미지 생성](https://pytorch-study.dreamitbiz.com/#/ch/3-1) | `ch14.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch14.ipynb) |
+| 15장 | [트랜스포머와 작은 챗봇 만들기](https://pytorch-study.dreamitbiz.com/#/ch/3-2) | `ch15.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch15.ipynb) |
+| 16장 | [BERT: 사전학습 모델을 불러와 미세조정하기](https://pytorch-study.dreamitbiz.com/#/ch/3-3) | `ch16.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch16.ipynb) |
+| 17장 | [영어 리뷰 감성 분석 (허깅페이스 datasets)](https://pytorch-study.dreamitbiz.com/#/ch/3-4) | `ch17.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch17.ipynb) |
 
 ### 제4부 비전 응용
 
@@ -79,9 +79,10 @@ GAN · 트랜스포머 · BERT
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 18장 | [응용_파이토치 날씨 이미지 분류 모델](https://pytorch-study.dreamitbiz.com/#/ch/4-1) | `ch18.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch18.ipynb) |
-| 19장 | [응용_파이토치 이미지 인식 얼굴로 나이 예측](https://pytorch-study.dreamitbiz.com/#/ch/4-2) | `ch19.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch19.ipynb) |
-| 20장 | [응용_파이토치 프로그래밍 CelebA를 이용한 이미지 분류](https://pytorch-study.dreamitbiz.com/#/ch/4-3) | `ch20.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch20.ipynb) |
+| 18장 | [날씨 사진 분류: 폴더에 든 사진과 전이 학습](https://pytorch-study.dreamitbiz.com/#/ch/4-1) | `ch18.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch18.ipynb) |
+| 19장 | [꽃 사진 분류: 102가지 종류와 미리 뽑아 둔 특성](https://pytorch-study.dreamitbiz.com/#/ch/4-2) | `ch19.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch19.ipynb) |
+| 20장 | [반려동물 사진 분류: 한 사진에 답이 둘인 모델](https://pytorch-study.dreamitbiz.com/#/ch/4-3) | `ch20.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch20.ipynb) |
+| 21장 | [음식 사진 분류: 큰 데이터에서 골라 실험하고 미세조정 다듬기](https://pytorch-study.dreamitbiz.com/#/ch/4-4) | `ch21.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch21.ipynb) |
 
 ### 제5부 강화학습
 
@@ -89,27 +90,27 @@ MDP 에서 SAC/TAC 까지
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 21장 | [1일차 1교시 — 강화학습 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-1) | `ch21.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch21.ipynb) |
-| 22장 | [1일차 2교시 — MDP 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-2) | `ch22.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch22.ipynb) |
-| 23장 | [1일차 3교시 — Dynamic Programming 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-3) | `ch23.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch23.ipynb) |
-| 24장 | [1일차 4교시 — Policy Iteration, Value Iteration 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-4) | `ch24.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch24.ipynb) |
-| 25장 | [1일차 5교시 — Monte-Carlo 방법, Temporal Difference 방법 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-5) | `ch25.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch25.ipynb) |
-| 26장 | [1일차 6교시 — SARSA와 Q-Learning 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-6) | `ch26.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch26.ipynb) |
-| 27장 | [1일차 7교시 — SARSA와 Q-Learning 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-7) | `ch27.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch27.ipynb) |
-| 28장 | [2일차 1교시 — DQN 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-8) | `ch28.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch28.ipynb) |
-| 29장 | [2일차 2교시 — Double DQN 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-9) | `ch29.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch29.ipynb) |
-| 30장 | [2일차 3교시 — PyTorch 소개 및 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-10) | `ch30.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch30.ipynb) |
-| 31장 | [2일차 4교시 — DQN, Double DQN 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-11) | `ch31.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch31.ipynb) |
-| 32장 | [2일차 5교시 — Policy Gradient 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-12) | `ch32.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch32.ipynb) |
-| 33장 | [2일차 6교시 — Actor-Critic 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-13) | `ch33.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch33.ipynb) |
-| 34장 | [2일차 7교시 — A2C 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-14) | `ch34.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch34.ipynb) |
-| 35장 | [3일차 1교시 — DDPG 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-15) | `ch35.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch35.ipynb) |
-| 36장 | [3일차 2교시 — DDPG 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-16) | `ch36.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch36.ipynb) |
-| 37장 | [3일차 3교시 — Maximum Entropy RL 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-17) | `ch37.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch37.ipynb) |
-| 38장 | [3일차 4교시 — SAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-18) | `ch38.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch38.ipynb) |
-| 39장 | [3일차 5교시 — TAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-19) | `ch39.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch39.ipynb) |
-| 40장 | [3일차 6교시 — SAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-20) | `ch40.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch40.ipynb) |
-| 41장 | [3일차 7교시 — TAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-21) | `ch41.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch41.ipynb) |
+| 22장 | [강화학습의 시작: 여러 팔 밴딧과 ε-탐욕](https://pytorch-study.dreamitbiz.com/#/ch/5-1) | `ch22.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch22.ipynb) |
+| 23장 | [상태가 있는 문제: 마르코프 결정 과정과 4 × 4 격자 세계](https://pytorch-study.dreamitbiz.com/#/ch/5-2) | `ch23.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch23.ipynb) |
+| 24장 | [정책 평가: 벨만 기대 방정식으로 상태 가치 계산하기](https://pytorch-study.dreamitbiz.com/#/ch/5-3) | `ch24.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch24.ipynb) |
+| 25장 | [가장 좋은 정책 찾기: 정책 반복과 가치 반복](https://pytorch-study.dreamitbiz.com/#/ch/5-4) | `ch25.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch25.ipynb) |
+| 26장 | [모델 없이 가치 추정하기: 몬테카를로와 시간차(TD) 방법](https://pytorch-study.dreamitbiz.com/#/ch/5-5) | `ch26.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch26.ipynb) |
+| 27장 | [상태 가치에서 행동 가치로: SARSA 와 Q-러닝의 갱신 식](https://pytorch-study.dreamitbiz.com/#/ch/5-6) | `ch27.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch27.ipynb) |
+| 28장 | [절벽 걷기에서 견주는 두 방법: SARSA 와 Q-러닝의 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-7) | `ch28.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch28.ipynb) |
+| 29장 | [표에서 신경망으로: DQN 의 생각과 경험 재현 버퍼](https://pytorch-study.dreamitbiz.com/#/ch/5-8) | `ch29.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch29.ipynb) |
+| 30장 | [목표값 계산하기: 타깃 네트워크와 Double DQN](https://pytorch-study.dreamitbiz.com/#/ch/5-9) | `ch30.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch30.ipynb) |
+| 31장 | [강화학습에 쓰는 파이토치: Q 네트워크와 한 번의 갱신, 행동의 확률 분포](https://pytorch-study.dreamitbiz.com/#/ch/5-10) | `ch31.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch31.ipynb) |
+| 32장 | [DQN 의 구현: CartPole 에서 DQN 과 Double DQN 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-11) | `ch32.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch32.ipynb) |
+| 33장 | [정책 경사: REINFORCE 로 CartPole 의 정책을 직접 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-12) | `ch33.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch33.ipynb) |
+| 34장 | [Actor-Critic: 정책과 가치를 함께 내놓는 신경망과 손실의 세 항](https://pytorch-study.dreamitbiz.com/#/ch/5-13) | `ch34.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch34.ipynb) |
+| 35장 | [A2C 의 구현: CartPole 에서 Actor-Critic 을 끝까지 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-14) | `ch35.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch35.ipynb) |
+| 36장 | [3일차 1교시 — DDPG 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-15) | `ch36.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch36.ipynb) |
+| 37장 | [3일차 2교시 — DDPG 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-16) | `ch37.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch37.ipynb) |
+| 38장 | [3일차 3교시 — Maximum Entropy RL 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-17) | `ch38.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch38.ipynb) |
+| 39장 | [3일차 4교시 — SAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-18) | `ch39.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch39.ipynb) |
+| 40장 | [3일차 5교시 — TAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-19) | `ch40.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch40.ipynb) |
+| 41장 | [3일차 6교시 — SAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-20) | `ch41.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch41.ipynb) |
+| 42장 | [3일차 7교시 — TAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-21) | `ch42.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch42.ipynb) |
 
 ### 제6부 비전·NLP 실전
 
@@ -117,22 +118,22 @@ Faster R-CNN → YOLO → Video → 말뭉치
 
 | 장 | 제목 | 노트북 | 코랩 |
 |---|---|---|---|
-| 42장 | [Image Task와 데이터셋 이해하기](https://pytorch-study.dreamitbiz.com/#/ch/6-1) | `ch42.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch42.ipynb) |
-| 43장 | [Pytorch Model Zoo(Faster R-CNN)](https://pytorch-study.dreamitbiz.com/#/ch/6-2) | `ch43.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch43.ipynb) |
-| 44장 | [Image 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-3) | `ch44.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch44.ipynb) |
-| 45장 | [Image 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-4) | `ch45.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch45.ipynb) |
-| 46장 | [Image 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-5) | `ch46.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch46.ipynb) |
-| 47장 | [Image 가중치로 추론 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-6) | `ch47.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch47.ipynb) |
-| 48장 | [YOLO 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-7) | `ch48.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch48.ipynb) |
-| 49장 | [YOLO 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-8) | `ch49.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch49.ipynb) |
-| 50장 | [YOLO 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-9) | `ch50.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch50.ipynb) |
-| 51장 | [YOLO 모델의 가중치로 추론 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-10) | `ch51.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch51.ipynb) |
-| 52장 | [Video 모델 선정 및 모델 input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-11) | `ch52.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch52.ipynb) |
-| 53장 | [Video 모델의 학습 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-12) | `ch53.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch53.ipynb) |
-| 54장 | [Video 모델의 학습 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-13) | `ch54.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch54.ipynb) |
-| 55장 | [말뭉치 정제하기_영어 자연어의 전처리](https://pytorch-study.dreamitbiz.com/#/ch/6-14) | `ch55.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch55.ipynb) |
-| 56장 | [말뭉치 정제하기_한국어 자연어의 전처리](https://pytorch-study.dreamitbiz.com/#/ch/6-15) | `ch56.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch56.ipynb) |
-| 57장 | [웹에서 글 모아 워드클라우드 만들기](https://pytorch-study.dreamitbiz.com/#/ch/6-16) | `ch57.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch57.ipynb) |
+| 43장 | [Image Task와 데이터셋 이해하기](https://pytorch-study.dreamitbiz.com/#/ch/6-1) | `ch43.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch43.ipynb) |
+| 44장 | [Pytorch Model Zoo(Faster R-CNN)](https://pytorch-study.dreamitbiz.com/#/ch/6-2) | `ch44.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch44.ipynb) |
+| 45장 | [Image 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-3) | `ch45.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch45.ipynb) |
+| 46장 | [Image 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-4) | `ch46.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch46.ipynb) |
+| 47장 | [Image 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-5) | `ch47.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch47.ipynb) |
+| 48장 | [Image 가중치로 추론 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-6) | `ch48.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch48.ipynb) |
+| 49장 | [YOLO 모델의 Input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-7) | `ch49.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch49.ipynb) |
+| 50장 | [YOLO 모델에 맞게 데이터 변형하기](https://pytorch-study.dreamitbiz.com/#/ch/6-8) | `ch50.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch50.ipynb) |
+| 51장 | [YOLO 모델 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/6-9) | `ch51.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch51.ipynb) |
+| 52장 | [YOLO 모델의 가중치로 추론 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-10) | `ch52.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch52.ipynb) |
+| 53장 | [Video 모델 선정 및 모델 input 분석하기](https://pytorch-study.dreamitbiz.com/#/ch/6-11) | `ch53.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch53.ipynb) |
+| 54장 | [Video 모델의 학습 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-12) | `ch54.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch54.ipynb) |
+| 55장 | [Video 모델의 학습 수행하기](https://pytorch-study.dreamitbiz.com/#/ch/6-13) | `ch55.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch55.ipynb) |
+| 56장 | [말뭉치 정제하기_영어 자연어의 전처리](https://pytorch-study.dreamitbiz.com/#/ch/6-14) | `ch56.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch56.ipynb) |
+| 57장 | [말뭉치 정제하기_한국어 자연어의 전처리](https://pytorch-study.dreamitbiz.com/#/ch/6-15) | `ch57.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch57.ipynb) |
+| 58장 | [웹에서 글 모아 워드클라우드 만들기](https://pytorch-study.dreamitbiz.com/#/ch/6-16) | `ch58.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch58.ipynb) |
 
 ### 부록 A · 포즈 추정
 
@@ -143,6 +144,15 @@ Faster R-CNN → YOLO → Video → 말뭉치
 | 부록 A-1 | [사람의 자세 알아내기](https://pytorch-study.dreamitbiz.com/#/ch/A-1) | `a1.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/a1.ipynb) |
 | 부록 A-2 | [모바일넷 기반 포즈 추정 모델](https://pytorch-study.dreamitbiz.com/#/ch/A-2) | `a2.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/a2.ipynb) |
 | 부록 A-3 | [훈련과 검증](https://pytorch-study.dreamitbiz.com/#/ch/A-3) | `a3.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/a3.ipynb) |
+
+### 부록 B · 얼굴 이미지 실습
+
+웹에서만 제공 — 책에는 싣지 않습니다. 데이터는 공식 배포처에서 직접 받습니다.
+
+| 장 | 제목 | 노트북 | 코랩 |
+|---|---|---|---|
+| 부록 B-1 | [얼굴로 나이 예측](https://pytorch-study.dreamitbiz.com/#/ch/B-1) | `b1.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/b1.ipynb) |
+| 부록 B-2 | [CelebA를 이용한 이미지 분류](https://pytorch-study.dreamitbiz.com/#/ch/B-2) | `b2.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/b2.ipynb) |
 
 ---
 
