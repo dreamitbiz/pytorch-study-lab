@@ -104,13 +104,13 @@ MDP 에서 SAC/TAC 까지
 | 33장 | [정책 경사: REINFORCE 로 CartPole 의 정책을 직접 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-12) | `ch33.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch33.ipynb) |
 | 34장 | [Actor-Critic: 정책과 가치를 함께 내놓는 신경망과 손실의 세 항](https://pytorch-study.dreamitbiz.com/#/ch/5-13) | `ch34.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch34.ipynb) |
 | 35장 | [A2C 의 구현: CartPole 에서 Actor-Critic 을 끝까지 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-14) | `ch35.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch35.ipynb) |
-| 36장 | [3일차 1교시 — DDPG 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-15) | `ch36.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch36.ipynb) |
-| 37장 | [3일차 2교시 — DDPG 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-16) | `ch37.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch37.ipynb) |
-| 38장 | [3일차 3교시 — Maximum Entropy RL 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-17) | `ch38.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch38.ipynb) |
-| 39장 | [3일차 4교시 — SAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-18) | `ch39.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch39.ipynb) |
-| 40장 | [3일차 5교시 — TAC 소개](https://pytorch-study.dreamitbiz.com/#/ch/5-19) | `ch40.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch40.ipynb) |
-| 41장 | [3일차 6교시 — SAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-20) | `ch41.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch41.ipynb) |
-| 42장 | [3일차 7교시 — TAC 구현](https://pytorch-study.dreamitbiz.com/#/ch/5-21) | `ch42.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch42.ipynb) |
+| 36장 | [연속 행동으로 넘어가기: DDPG 의 Actor 와 Critic, 타깃 네트워크의 소프트 업데이트](https://pytorch-study.dreamitbiz.com/#/ch/5-15) | `ch36.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch36.ipynb) |
+| 37장 | [DDPG 의 구현: Pendulum 에서 Actor 와 Critic 을 함께 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-16) | `ch37.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch37.ipynb) |
+| 38장 | [최대 엔트로피 강화학습: 보상에 엔트로피를 더한 목표와 온도 alpha](https://pytorch-study.dreamitbiz.com/#/ch/5-17) | `ch38.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch38.ipynb) |
+| 39장 | [SAC 의 확률적 Actor: 평균과 표준편차를 내놓는 신경망, 재매개변수화, tanh 와 로그 확률 보정](https://pytorch-study.dreamitbiz.com/#/ch/5-18) | `ch39.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch39.ipynb) |
+| 40장 | [q-로그와 Tsallis 엔트로피: 로그를 바꾼 엔트로피와 확률이 0이 되는 정책](https://pytorch-study.dreamitbiz.com/#/ch/5-19) | `ch40.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch40.ipynb) |
+| 41장 | [SAC 의 구현: Pendulum 에서 Critic 둘과 온도를 함께 학습하기](https://pytorch-study.dreamitbiz.com/#/ch/5-20) | `ch41.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch41.ipynb) |
+| 42장 | [TAC 의 구현: SAC 의 2줄을 q-로그로 바꾸어 Pendulum 에서 비교하고 5부를 돌아보기](https://pytorch-study.dreamitbiz.com/#/ch/5-21) | `ch42.ipynb` | [코랩에서 열기](https://colab.research.google.com/github/dreamitbiz/pytorch-study-lab/blob/main/ch42.ipynb) |
 
 ### 제6부 비전·NLP 실전
 
